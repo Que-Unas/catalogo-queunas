@@ -1,0 +1,11 @@
+# Archivos internos de trabajo (NO se suben al repositorio publico)
+guia_imagenes.csv
+faltantes_por_foto.csv
+organizar_catalogo.py
+EJECUTAR_ORGANIZADOR.bat
+kit_catalogo_queunas.zip
+*.tmp_ren
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
